@@ -1,0 +1,97 @@
+h1{
+    font-size: 32px;
+    color: blue;
+}
+h2{
+    font-weight: bold;
+    text-align: center;
+}
+.p1{
+
+    color: red;
+}
+.p2{
+    font-size: 20px;
+    line: height 1.5em;
+}
+.p3{
+    text-transform: uppercase;
+}
+.p4{
+    letter-spacing: 2px;
+}
+.p5{
+    font-style: italic;
+}
+span{
+    background-color: yellow;
+}
+.div1{
+    padding: 20px;
+    background-color: lightgrey;
+}
+.div2{
+    margin: 30px;
+    border: 2px solid black;
+}
+a {
+    color: green;
+    text-decoration: none;
+}
+button{
+    background-attachment: blue;
+    color: white;
+}
+.li1{
+    padding: 10px;
+}
+.li2{
+    list-style-type: square;
+}
+.li3{
+    font-size: 18px;
+}
+.li4{
+    margin-left: 20px;
+}
+.li5{
+    font-weight: bold;
+}
+.li6{
+    color: purple;
+}
+.p6{
+    width: 150px;
+    border-radius: 50%;
+}
+.th1{
+    background-color: gray;
+}
+.th2{
+    padding: 10px;
+}
+.td1{
+    border: 1px solid black;
+}
+.td2{
+    text-align: center;
+}
+section{
+    background-color: lightblue;
+    padding: 20px;
+}
+article{
+    margin: 40px auto;
+    text-align: justify;
+}
+form{
+    margin-top: 20px;
+    padding: 10px;
+}
+input{
+    border: 1px solid blue;
+}
+footer{
+    font-size: 14px;
+    text-align: center;
+}
